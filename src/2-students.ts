@@ -1,14 +1,5 @@
-class Course {
-  subject: string;
-  grade: number;
-
-  constructor(subject: string, grade: number) {
-    this.subject = subject;
-    this.grade = grade;
-  }
-}
-
-class Student {
+import { Course } from "./2-course.js";
+export class Student {
   studentID: number;
   name: string;
   courses: Course[];
@@ -39,7 +30,7 @@ class Student {
 }
 
 //3 คน คนละ 4 วิชา
-const students: Student[] = [
+export const students: Student[] = [
   new Student(1, "SomNamNa", [
     new Course("Math", 3.5),
     new Course("English", 3.0),
@@ -59,16 +50,3 @@ const students: Student[] = [
     new Course("Art", 4.0),
   ])
 ];
-
-// แสดงผลข้อมูลนักศึกษาทุกคน
-console.log("\n=== ก่อนเพิ่มรายวิชา ===");
-students.forEach(s => s.showInfo());
-
-// เพิ่มรายวิชาใหม่ คนละ 1 วิชา
-students[0].addCourse("Music", 3.5);
-students[1].addCourse("Programming", 3.0);
-students[2].addCourse("Economics", 3.5);
-
-// แสดงผลอีกครั้ง
-console.log("\n=== หลังเพิ่มรายวิชา ===");
-students.forEach(s => s.showInfo());
