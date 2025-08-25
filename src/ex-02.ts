@@ -3,9 +3,17 @@ const students: string[] = ["พศวีร์", "มาร์คคริส",
 "เดชาวัต", "อชิรกรณ์", "จั๋งธีร์", "ภีมวสุ" ]; 
 
 function listStudents(names: string[]): void { 
+    
+    //for
     for (const n of names) { 
         console.log("Student:", n); 
     }
+   
+    //forEach
+    names.forEach(n => console.log("Student:", n));
+
+    //map
+    names.map(n => console.log("Student:", n));
 } 
 
 listStudents(students); 
